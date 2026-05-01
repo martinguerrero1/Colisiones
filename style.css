@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #1a1919;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    height: 100vh;
+}
+
+#lienzo{
+    background-color: #d1d3db;
+    border: #000000 5px solid;
+    border-radius: 10px;
+    height: 80%;
+}
